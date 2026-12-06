@@ -165,7 +165,7 @@ ollama pull nimble (optional, very large)
 * Introduction to prototype-based languages (IO)
 
 ### Preparation
-* Download IO interpreter from http://iolanguage.org/binaries.html
+* Download IO interpreter from https://github.com/IoLanguage/io/releases/
 * Checkout this repository to get all examples
 
 
